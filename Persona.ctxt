@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Persona
+comment0.text=\r\n\ Persona\ que\ puede\ tener\ un\ boleto\ del\ museo.\r\n
+comment1.params=nombre\ ident
+comment1.target=Persona(java.lang.String,\ java.lang.String)
+comment1.text=\r\n\ Crea\ una\ persona\ con\ nombre\ e\ identificaci\u00F3n.\r\n\ @param\ nombre\ nombre\r\n\ @param\ ident\ identificaci\u00F3n\r\n
+comment2.params=nombre
+comment2.target=Persona(java.lang.String)
+comment2.text=\r\n\ Crea\ una\ persona\ solo\ con\ nombre.\r\n\ @param\ nombre\ nombre\r\n
+comment3.params=pIdentificacion
+comment3.target=void\ setIdentificacion(java.lang.String)
+comment3.text=\r\n\ Cambia\ la\ identificaci\u00F3n.\r\n\ @param\ pIdentificacion\ nueva\ identificaci\u00F3n\r\n
+comment4.params=pMiBoleto
+comment4.target=void\ asignarBoleto(BoletoMuseo)
+comment4.text=\r\n\ Asigna\ un\ boleto.\r\n\ @param\ pMiBoleto\ boleto\r\n
+comment5.params=
+comment5.target=int\ consultarMiNumeroDeBoleto()
+comment5.text=\r\n\ Devuelve\ el\ n\u00FAmero\ del\ boleto.\r\n\ @return\ n\u00FAmero\ de\ boleto\r\n
+comment6.params=
+comment6.target=java.lang.String\ toString()
+comment6.text=\r\n\ Texto\ con\ los\ datos\ de\ la\ persona.\r\n\ @return\ informaci\u00F3n\r\n
+numComments=7
